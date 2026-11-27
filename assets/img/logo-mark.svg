@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="نشان گیتی پلاست">
+  <defs>
+    <clipPath id="gp-bottle">
+      <path d="M52 30 L52 22 Q52 18 56 18 L64 18 Q68 18 68 22 L68 30 C68 38 84 40 84 52 L84 92 Q84 100 76 100 L44 100 Q36 100 36 92 L36 52 C36 40 52 38 52 30 Z"/>
+    </clipPath>
+  </defs>
+  <circle cx="60" cy="60" r="55" fill="none" stroke="#E39B2E" stroke-width="6" stroke-linecap="round" stroke-dasharray="290 56" transform="rotate(-62 60 60)"/>
+  <path d="M52 30 L52 22 Q52 18 56 18 L64 18 Q68 18 68 22 L68 30 C68 38 84 40 84 52 L84 92 Q84 100 76 100 L44 100 Q36 100 36 92 L36 52 C36 40 52 38 52 30 Z" fill="#10303A"/>
+  <g clip-path="url(#gp-bottle)" fill="none" stroke="#F4F6F5" stroke-width="3">
+    <ellipse cx="60" cy="72" rx="13" ry="34"/>
+    <path d="M30 60 Q60 68 90 60"/>
+    <path d="M30 82 Q60 90 90 82"/>
+  </g>
+  <rect x="50" y="14" width="20" height="6" rx="2" fill="#E39B2E"/>
+</svg>

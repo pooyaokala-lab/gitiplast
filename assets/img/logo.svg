@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120" role="img" aria-label="گیتی پلاست">
+  <defs>
+    <clipPath id="gpl-bottle">
+      <path d="M452 30 L452 22 Q452 18 456 18 L464 18 Q468 18 468 22 L468 30 C468 38 484 40 484 52 L484 92 Q484 100 476 100 L444 100 Q436 100 436 92 L436 52 C436 40 452 38 452 30 Z"/>
+    </clipPath>
+  </defs>
+  <!-- نشان (سمت راست، چون خط فارسی راست‌به‌چپ است) -->
+  <circle cx="460" cy="60" r="55" fill="none" stroke="#E39B2E" stroke-width="6" stroke-linecap="round" stroke-dasharray="290 56" transform="rotate(-62 460 60)"/>
+  <path d="M452 30 L452 22 Q452 18 456 18 L464 18 Q468 18 468 22 L468 30 C468 38 484 40 484 52 L484 92 Q484 100 476 100 L444 100 Q436 100 436 92 L436 52 C436 40 452 38 452 30 Z" fill="#10303A"/>
+  <g clip-path="url(#gpl-bottle)" fill="none" stroke="#F4F6F5" stroke-width="3">
+    <ellipse cx="460" cy="72" rx="13" ry="34"/>
+    <path d="M430 60 Q460 68 490 60"/>
+    <path d="M430 82 Q460 90 490 82"/>
+  </g>
+  <rect x="450" y="14" width="20" height="6" rx="2" fill="#E39B2E"/>
+  <!-- نوشته: پیش از چاپ یا ثبت علامت تجاری، در Inkscape یا Illustrator به منحنی (Outline) تبدیل شود -->
+  <text x="385" y="66" text-anchor="end" direction="rtl" font-family="Vazirmatn, Tahoma, sans-serif" font-weight="800" font-size="56" fill="#10303A">گیتی پلاست</text>
+  <text x="385" y="100" text-anchor="end" font-family="Vazirmatn, Tahoma, sans-serif" font-weight="600" font-size="20" letter-spacing="6" fill="#E39B2E">GITI PLAST</text>
+</svg>
